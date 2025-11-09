@@ -1,0 +1,12 @@
+
+## 🛠 Technologies Used
+
+- HTML5, CSS3, JavaScript (ES6+)
+- GitHub REST API
+- Google OAuth 2.0
+- Local Storage API
+- Responsive CSS Grid/Flexbox
+
+## 📄 License
+
+MIT License - see LICENSE file for details
